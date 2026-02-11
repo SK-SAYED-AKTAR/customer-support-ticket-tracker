@@ -6,8 +6,8 @@ A minimal internal tool for recording, viewing, and updating customer support ti
 
 | Layer    | Technology            | Rationale                                                                 |
 |----------|-----------------------|---------------------------------------------------------------------------|
-| Frontend | Next.js 15 + React 19 | App Router with TypeScript provides great DX and type safety              |
-| Styling  | Tailwind CSS 4        | Utility-first CSS — fast to iterate, zero config for an MVP               |
+| Frontend | Next.js               | App Router with TypeScript provides great DX and type safety              |
+| Styling  | Tailwind CSS          | Utility-first CSS — fast to iterate, zero config for an MVP               |
 | Backend  | FastAPI (Python)      | Lightweight, auto-generated OpenAPI docs, built-in validation via Pydantic |
 | Data     | In-memory dictionary  | Simplest approach for MVP — no DB setup required                          |
 
